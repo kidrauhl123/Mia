@@ -40,6 +40,12 @@ Accounts, friends, groups, Bot identities and conversations sync through the clo
 **Do I need to know how to code?**
 No. Mia provides the chat, identity, sync and permission layer. Claude Code and Codex reuse local CLIs when present, while Hermes remains an explicit runtime setup. On a first run with no local engine, Mia can prepare its private managed Claude Code runtime without changing global system configuration.
 
+## License
+
+Mia is licensed under the [MIT License](LICENSE).
+
+Third-party dependencies, bundled components, and assets remain subject to their respective licenses and copyright notices.
+
 ---
 
 > Looking for technical details or want to contribute? See `CLAUDE.md` and `AGENTS.md`.

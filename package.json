@@ -2,6 +2,7 @@
   "name": "mia",
   "version": "0.1.77",
   "private": true,
+  "license": "MIT",
   "workspaces": [
     "apps/mobile-rn",
     "packages/shared"
@@ -134,6 +135,7 @@
       "url": "https://mia.gifgif.cn/updates/"
     },
     "files": [
+      "LICENSE",
       "package.json",
       "packages/shared/**/*",
       "src/**/*",
